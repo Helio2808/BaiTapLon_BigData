@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "n": 10000000,
+  "start": "2026-12-07",
+  "end_exclusive": "2027-03-01",
+  "batch_size": 100000,
+  "numpy": "2.3.5",
+  "files": {
+    "enrollment": {
+      "rows": 100000,
+      "bytes": 3500048,
+      "sha256": "497c55b7c16b40e1962e965e2dbae34742ae39995b3e06a95d6be4778996c2c5"
+    },
+    "assignment": {
+      "rows": 3600,
+      "bytes": 126034,
+      "sha256": "3051bdc427ef01e334d1e63932fddce28409b73e63b4db13fa6482fb73d192cc"
+    },
+    "submission": {
+      "rows": 718793,
+      "bytes": 30837642,
+      "sha256": "67bfc05764943710404d57b2e9082507fe6199bbeadf761b8b6f129018b61154"
+    },
+    "outcome": {
+      "rows": 100000,
+      "bytes": 1790295,
+      "sha256": "d6ae7fdb606b66a8286024147f5a5be4fe7b09ee1305f1e17ef050592905addf"
+    },
+    "lms": {
+      "rows": 10000000,
+      "bytes": 778862965,
+      "sha256": "959bbcdda09e504711c56d9e7f834723e4c5660d0f2b9f6bf79d47dbb263058b"
+    }
+  }
+}

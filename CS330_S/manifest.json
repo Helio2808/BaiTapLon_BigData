@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "n": 1000000,
+  "start": "2026-12-07",
+  "files": {
+    "enrollment": {
+      "rows": 10000,
+      "bytes": 340049,
+      "sha256": "3c7bc0441fd25fe157132b2520f18a2b869e94805ca27002bf1f339dfc4fa064"
+    },
+    "assignment": {
+      "rows": 360,
+      "bytes": 12275,
+      "sha256": "847615280167e0501d5b6fdff0c33b14b46f5f54189407a23903bdad74da41f3"
+    },
+    "submission": {
+      "rows": 71888,
+      "bytes": 3009381,
+      "sha256": "dbf4bc12f83b589e0455d25d6daca51d6ea187df8d5b9da7f23ee67c3bf07baa"
+    },
+    "outcome": {
+      "rows": 10000,
+      "bytes": 168815,
+      "sha256": "a0aa29dfbc655a5661ff0826ae8f2747d72f4aaea735df89ea10f58ed40e9d19"
+    },
+    "lms": {
+      "rows": 1000000,
+      "bytes": 76895837,
+      "sha256": "ef9b1fb00b797598a15f72738dae1c1a6bf656431fdd151a68940383f328641f"
+    }
+  }
+}

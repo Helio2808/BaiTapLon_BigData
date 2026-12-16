@@ -1,0 +1,43 @@
+# Môi trường Python và cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Cấu hình cá nhân / thông tin bí mật
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LMS lớn: tạo lại từ generator và manifest
+/CS330_S/raw/lms.csv
+/CS330_L/raw/lms.csv
+
+# Dữ liệu đã xử lý, Spark và Hadoop (có thể tạo lại)
+*.parquet
+/CS330_S/clean/
+/CS330_S/serving/
+/CS330_L/clean/
+/CS330_L/serving/
+spark-warehouse/
+metastore_db/
+derby.log
+spark-events/
+*.log
+*.tmp
+
+# File nén tải về (không phải mã nguồn)
+*.zip
+*.tar.gz
+*.tgz
